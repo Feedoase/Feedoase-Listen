@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": "2026.11.19.2006",
+  "version": "2026.11.29.2216",
   "name": "Zentrale Sperrliste von Feedoase (Startfassung)",
   "categories": {
     "partei": "Parteien",
@@ -40,28 +40,6 @@
       "domains": [
         "afd.de",
         "afdbundestag.de"
-      ]
-    },
-    {
-      "id": "fdp",
-      "name": "FDP",
-      "category": "partei",
-      "keys": [
-        "ig:u:fdp"
-      ],
-      "namePatterns": [
-        "^FDP\\b",
-        {
-          "pattern": "^Freie Demokraten\\b",
-          "flags": "i"
-        },
-        {
-          "pattern": "^Junge Liberale\\b",
-          "flags": "i"
-        }
-      ],
-      "domains": [
-        "fdp.de"
       ]
     },
     {
@@ -106,6 +84,23 @@
       "domains": []
     },
     {
+      "id": "bunte",
+      "name": "BUNTE",
+      "category": "medium",
+      "keys": [
+        "ig:u:bunte"
+      ],
+      "namePatterns": [
+        {
+          "pattern": "^BUNTE(\\.de)?$",
+          "flags": "i"
+        }
+      ],
+      "domains": [
+        "bunte.de"
+      ]
+    },
+    {
       "id": "business-insider",
       "name": "Business Insider",
       "category": "medium",
@@ -119,6 +114,23 @@
       "domains": [
         "businessinsider.com",
         "businessinsider.de"
+      ]
+    },
+    {
+      "id": "gala",
+      "name": "GALA",
+      "category": "medium",
+      "keys": [
+        "ig:u:gala_magazin"
+      ],
+      "namePatterns": [
+        {
+          "pattern": "^GALA(\\.de)?$",
+          "flags": "i"
+        }
+      ],
+      "domains": [
+        "gala.de"
       ]
     },
     {
@@ -189,6 +201,24 @@
       ]
     },
     {
+      "id": "promipool",
+      "name": "Promipool",
+      "category": "medium",
+      "keys": [
+        "fb:u:promipoolretro",
+        "ig:u:promipool"
+      ],
+      "namePatterns": [
+        {
+          "pattern": "^Promipool\\b",
+          "flags": "i"
+        }
+      ],
+      "domains": [
+        "promipool.de"
+      ]
+    },
+    {
       "id": "prosieben",
       "name": "ProSieben",
       "category": "medium",
@@ -213,12 +243,13 @@
         "ig:u:rtl_de",
         "ig:u:rtlhessen",
         "ig:u:rtlnord",
-        "ig:u:rtlwest"
+        "ig:u:rtlwest",
+        "ig:u:rtl_exclusiv"
       ],
       "namePatterns": [
         "^RTL$",
         {
-          "pattern": "^RTL (Nord|Süd|Ost|West|Hessen)\\b",
+          "pattern": "^RTL (Nord|Süd|Ost|West|Hessen|Exclusiv)\\b",
           "flags": "i"
         }
       ],
@@ -547,6 +578,20 @@
       ]
     },
     {
+      "id": "nachrichtenradar",
+      "name": "Nachrichtenradar",
+      "category": "magazine",
+      "keys": [
+        "fb:u:nachrichtenradar"
+      ],
+      "namePatterns": [
+        {
+          "pattern": "^Nachrichtenradar\\b",
+          "flags": "i"
+        }
+      ]
+    },
+    {
       "id": "nius",
       "name": "NIUS",
       "category": "magazine",
@@ -784,7 +829,7 @@
     {
       "id": "dritter-weg",
       "name": "Der III. Weg",
-      "category": "organisationen",
+      "category": "partei",
       "keys": [],
       "namePatterns": [
         {
@@ -803,7 +848,7 @@
     {
       "id": "die-heimat",
       "name": "Die Heimat (ehemals NPD)",
-      "category": "organisationen",
+      "category": "partei",
       "keys": [],
       "namePatterns": [
         "^NPD\\b",
@@ -835,7 +880,7 @@
     {
       "id": "freie-sachsen",
       "name": "Freie Sachsen",
-      "category": "organisationen",
+      "category": "partei",
       "keys": [],
       "namePatterns": [
         {
@@ -895,7 +940,7 @@
     {
       "id": "neue-staerke",
       "name": "Neue Stärke Partei",
-      "category": "organisationen",
+      "category": "partei",
       "keys": [],
       "namePatterns": [
         {
@@ -934,11 +979,34 @@
       ]
     },
     {
+      "id": "aktivistmann",
+      "name": "Aktivistmann",
+      "category": "onlinekanaele",
+      "keys": [
+        "ig:u:aktivistmann",
+        "tt:u:deraktivistmann"
+      ],
+      "namePatterns": [
+        {
+          "pattern": "^(Der ?)?Aktivist ?Mann\\b",
+          "flags": "i"
+        }
+      ]
+    },
+    {
       "id": "p-attila-hildmann",
       "name": "Attila Hildmann",
       "category": "onlinekanaele",
       "names": [
         "Attila Hildmann"
+      ]
+    },
+    {
+      "id": "bjoern-banane",
+      "name": "bjoern_banane",
+      "category": "onlinekanaele",
+      "keys": [
+        "tt:u:bjoern_banane"
       ]
     },
     {
@@ -1007,6 +1075,20 @@
       "namePatterns": [
         {
           "pattern": "^Neverforgetniki\\b",
+          "flags": "i"
+        }
+      ]
+    },
+    {
+      "id": "powermeinung",
+      "name": "Powermeinung",
+      "category": "onlinekanaele",
+      "keys": [
+        "tt:u:powermeinung1"
+      ],
+      "namePatterns": [
+        {
+          "pattern": "^Powermeinung\\b",
           "flags": "i"
         }
       ]
@@ -1844,14 +1926,6 @@
       ]
     },
     {
-      "id": "p-wolfgang-schaeuble",
-      "name": "Wolfgang Schäuble",
-      "category": "politiker",
-      "names": [
-        "Wolfgang Schäuble"
-      ]
-    },
-    {
       "id": "p-constantin-schreiber",
       "name": "Constantin Schreiber",
       "category": "fernsehen",
@@ -2077,14 +2151,6 @@
       "category": "boulevard",
       "names": [
         "Jenny Elvers"
-      ]
-    },
-    {
-      "id": "p-jens-buechner",
-      "name": "Jens Büchner",
-      "category": "boulevard",
-      "names": [
-        "Jens Büchner"
       ]
     },
     {
@@ -2530,15 +2596,6 @@
       ]
     },
     {
-      "id": "p-charlie-kirk",
-      "name": "Charlie Kirk",
-      "category": "international",
-      "names": [
-        "Charlie Kirk"
-      ],
-      "verifiedOnly": true
-    },
-    {
       "id": "p-dan-bongino",
       "name": "Dan Bongino",
       "category": "international",
@@ -2873,7 +2930,8 @@
   "hashed": {
     "salt": "mir-reichts-v1",
     "items": [
-      "7387945a7e5f13cd"
+      "7387945a7e5f13cd",
+      "8c3306b2f79ed8b9"
     ]
   },
   "wordLists": [
@@ -2892,11 +2950,15 @@
           "mode": "exact"
         },
         {
-          "text": "FDP",
+          "text": "Freie Sachsen",
           "mode": "exact"
         },
         {
-          "text": "Freie Demokraten",
+          "text": "III. Weg",
+          "mode": "exact"
+        },
+        {
+          "text": "NPD",
           "mode": "exact"
         }
       ]
@@ -3104,16 +3166,8 @@
           "mode": "exact"
         },
         {
-          "text": "Freie Sachsen",
-          "mode": "exact"
-        },
-        {
           "text": "Identitäre",
           "mode": "forms"
-        },
-        {
-          "text": "III. Weg",
-          "mode": "exact"
         },
         {
           "text": "Institut für Staatspolitik",
@@ -3122,10 +3176,6 @@
         {
           "text": "Junge Nationalisten",
           "mode": "forms"
-        },
-        {
-          "text": "NPD",
-          "mode": "exact"
         },
         {
           "text": "Reichsbürger",
@@ -3183,10 +3233,6 @@
       "description": "Blendet Beiträge aus, in denen diese Personen genannt werden, auch Berichte über sie. Unverwechselbare Nachnamen reichen.",
       "default": true,
       "words": [
-        {
-          "text": "Aigner",
-          "mode": "forms"
-        },
         {
           "text": "Alexander Dobrindt",
           "mode": "forms"
@@ -3380,10 +3426,6 @@
           "mode": "forms"
         },
         {
-          "text": "Hansel",
-          "mode": "forms"
-        },
-        {
           "text": "Haseloff",
           "mode": "forms"
         },
@@ -3493,10 +3535,6 @@
         },
         {
           "text": "Lichert",
-          "mode": "forms"
-        },
-        {
-          "text": "Lindner",
           "mode": "forms"
         },
         {
@@ -3612,10 +3650,6 @@
           "mode": "forms"
         },
         {
-          "text": "Schäuble",
-          "mode": "forms"
-        },
-        {
           "text": "Schnieder",
           "mode": "forms"
         },
@@ -3717,10 +3751,6 @@
         },
         {
           "text": "Wiebke Muhsal",
-          "mode": "forms"
-        },
-        {
-          "text": "Wolfgang Schäuble",
           "mode": "forms"
         }
       ]
@@ -3867,10 +3897,6 @@
           "mode": "forms"
         },
         {
-          "text": "Jens Büchner",
-          "mode": "forms"
-        },
-        {
           "text": "Jürgen Milski",
           "mode": "forms"
         },
@@ -3990,10 +4016,6 @@
         },
         {
           "text": "Fynn Kliemann",
-          "mode": "forms"
-        },
-        {
-          "text": "Hummels",
           "mode": "forms"
         },
         {
@@ -4147,9 +4169,21 @@
         {
           "text": "Maschmeyer",
           "mode": "forms"
+        }
+      ]
+    },
+    {
+      "id": "erw-verbaende",
+      "name": "Erwähnungen: Verbände und Gewerkschaften",
+      "description": "Blendet Beiträge aus, in denen diese Personen genannt werden, auch Berichte über sie. Nur volle Namen, weil die Nachnamen häufig sind.",
+      "default": true,
+      "words": [
+        {
+          "text": "Manuel Ostermann",
+          "mode": "forms"
         },
         {
-          "text": "Thelen",
+          "text": "Rainer Wendt",
           "mode": "forms"
         }
       ]
