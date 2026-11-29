@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": "2026.11.29.2216",
+  "version": "2026.11.29.2250",
   "name": "Zentrale Sperrliste von Feedoase (Startfassung)",
   "categories": {
     "partei": "Parteien",
@@ -34,6 +34,10 @@
         },
         {
           "pattern": "^Junge Alternative\\b",
+          "flags": "i"
+        },
+        {
+          "pattern": "^Generation Deutschland\\b",
           "flags": "i"
         }
       ],
@@ -356,6 +360,21 @@
       ]
     },
     {
+      "id": "anti-spiegel",
+      "name": "Anti-Spiegel",
+      "category": "magazine",
+      "keys": [],
+      "namePatterns": [
+        {
+          "pattern": "^Anti-Spiegel\\b",
+          "flags": "i"
+        }
+      ],
+      "domains": [
+        "anti-spiegel.ru"
+      ]
+    },
+    {
       "id": "apollo-news",
       "name": "Apollo News",
       "category": "magazine",
@@ -667,6 +686,36 @@
       ]
     },
     {
+      "id": "report24",
+      "name": "Report24",
+      "category": "magazine",
+      "keys": [],
+      "namePatterns": [
+        {
+          "pattern": "^Report24\\b",
+          "flags": "i"
+        }
+      ],
+      "domains": [
+        "report24.news"
+      ]
+    },
+    {
+      "id": "rt-de",
+      "name": "RT DE",
+      "category": "magazine",
+      "keys": [],
+      "namePatterns": [
+        {
+          "pattern": "^RT (DE|Deutsch)\\b",
+          "flags": "i"
+        }
+      ],
+      "domains": [
+        "de.rt.com"
+      ]
+    },
+    {
       "id": "sezession",
       "name": "Sezession",
       "category": "magazine",
@@ -878,6 +927,35 @@
       ]
     },
     {
+      "id": "die-rechte",
+      "name": "Die Rechte",
+      "category": "partei",
+      "keys": [],
+      "namePatterns": [
+        {
+          "pattern": "^Die Rechte\\b",
+          "flags": "i"
+        }
+      ],
+      "domains": []
+    },
+    {
+      "id": "fpoe",
+      "name": "FPÖ (Österreich)",
+      "category": "partei",
+      "keys": [],
+      "namePatterns": [
+        "^FPÖ",
+        {
+          "pattern": "^Freiheitliche Partei Österreichs",
+          "flags": "i"
+        }
+      ],
+      "domains": [
+        "fpoe.at"
+      ]
+    },
+    {
       "id": "freie-sachsen",
       "name": "Freie Sachsen",
       "category": "partei",
@@ -951,6 +1029,47 @@
       "domains": []
     },
     {
+      "id": "pegida",
+      "name": "Pegida",
+      "category": "organisationen",
+      "keys": [],
+      "namePatterns": [
+        {
+          "pattern": "^PEGIDA\\b",
+          "flags": "i"
+        }
+      ],
+      "domains": []
+    },
+    {
+      "id": "querdenken",
+      "name": "Querdenken",
+      "category": "organisationen",
+      "keys": [],
+      "namePatterns": [
+        {
+          "pattern": "^Querdenken\\b",
+          "flags": "i"
+        }
+      ],
+      "domains": [
+        "querdenken-711.de"
+      ]
+    },
+    {
+      "id": "reconquista-germanica",
+      "name": "Reconquista Germanica",
+      "category": "organisationen",
+      "keys": [],
+      "namePatterns": [
+        {
+          "pattern": "^Reconquista Germanica\\b",
+          "flags": "i"
+        }
+      ],
+      "domains": []
+    },
+    {
       "id": "reichsbuerger",
       "name": "Reichsbürgerbewegung",
       "category": "organisationen",
@@ -1010,11 +1129,43 @@
       ]
     },
     {
+      "id": "p-erik-ahrens",
+      "name": "Erik Ahrens",
+      "category": "onlinekanaele",
+      "names": [
+        "Erik Ahrens"
+      ]
+    },
+    {
       "id": "p-eva-herman",
       "name": "Eva Herman",
       "category": "onlinekanaele",
       "names": [
         "Eva Herman"
+      ]
+    },
+    {
+      "id": "p-gotz-kubitschek",
+      "name": "Götz Kubitschek",
+      "category": "onlinekanaele",
+      "names": [
+        "Götz Kubitschek"
+      ]
+    },
+    {
+      "id": "p-julian-reichelt",
+      "name": "Julian Reichelt",
+      "category": "onlinekanaele",
+      "names": [
+        "Julian Reichelt"
+      ]
+    },
+    {
+      "id": "p-jurgen-elsasser",
+      "name": "Jürgen Elsässer",
+      "category": "onlinekanaele",
+      "names": [
+        "Jürgen Elsässer"
       ]
     },
     {
@@ -1066,6 +1217,38 @@
       ]
     },
     {
+      "id": "p-lutz-bachmann",
+      "name": "Lutz Bachmann",
+      "category": "onlinekanaele",
+      "names": [
+        "Lutz Bachmann"
+      ]
+    },
+    {
+      "id": "p-martin-sellner",
+      "name": "Martin Sellner",
+      "category": "onlinekanaele",
+      "names": [
+        "Martin Sellner"
+      ]
+    },
+    {
+      "id": "p-michael-sturzenberger",
+      "name": "Michael Stürzenberger",
+      "category": "onlinekanaele",
+      "names": [
+        "Michael Stürzenberger"
+      ]
+    },
+    {
+      "id": "p-naomi-seibt",
+      "name": "Naomi Seibt",
+      "category": "onlinekanaele",
+      "names": [
+        "Naomi Seibt"
+      ]
+    },
+    {
       "id": "neverforgetniki",
       "name": "Neverforgetniki",
       "category": "onlinekanaele",
@@ -1080,6 +1263,15 @@
       ]
     },
     {
+      "id": "p-nikolai-nerling",
+      "name": "Nikolai Nerling",
+      "category": "onlinekanaele",
+      "names": [
+        "Nikolai Nerling",
+        "Der Volkslehrer"
+      ]
+    },
+    {
       "id": "powermeinung",
       "name": "Powermeinung",
       "category": "onlinekanaele",
@@ -1091,6 +1283,14 @@
           "pattern": "^Powermeinung\\b",
           "flags": "i"
         }
+      ]
+    },
+    {
+      "id": "p-tim-kellner",
+      "name": "Tim Kellner",
+      "category": "onlinekanaele",
+      "names": [
+        "Tim Kellner"
       ]
     },
     {
@@ -1132,6 +1332,14 @@
       "category": "politiker",
       "names": [
         "Andreas Jurca"
+      ]
+    },
+    {
+      "id": "p-andreas-kalbitz",
+      "name": "Andreas Kalbitz",
+      "category": "politiker",
+      "names": [
+        "Andreas Kalbitz"
       ]
     },
     {
@@ -1382,6 +1590,15 @@
       ]
     },
     {
+      "id": "p-hans-georg-maassen",
+      "name": "Hans-Georg Maaßen",
+      "category": "politiker",
+      "names": [
+        "Hans-Georg Maaßen",
+        "Hans-Georg Maassen"
+      ]
+    },
+    {
       "id": "p-hans-thomas-tillschneider",
       "name": "Hans-Thomas Tillschneider",
       "category": "politiker",
@@ -1427,6 +1644,14 @@
       "category": "politiker",
       "names": [
         "Ingo Senftleben"
+      ]
+    },
+    {
+      "id": "p-jean-pascal-hohm",
+      "name": "Jean-Pascal Hohm",
+      "category": "politiker",
+      "names": [
+        "Jean-Pascal Hohm"
       ]
     },
     {
@@ -2280,6 +2505,14 @@
       ]
     },
     {
+      "id": "p-andrew-tate",
+      "name": "Andrew Tate",
+      "category": "influencer",
+      "names": [
+        "Andrew Tate"
+      ]
+    },
+    {
       "id": "p-bibi-classen",
       "name": "Bibi Claßen",
       "category": "influencer",
@@ -2460,6 +2693,14 @@
       "category": "musik",
       "names": [
         "Jürgen Drews"
+      ]
+    },
+    {
+      "id": "p-kanye-west",
+      "name": "Kanye West",
+      "category": "musik",
+      "names": [
+        "Kanye West"
       ]
     },
     {
@@ -2647,6 +2888,14 @@
       ]
     },
     {
+      "id": "p-herbert-kickl",
+      "name": "Herbert Kickl",
+      "category": "international",
+      "names": [
+        "Herbert Kickl"
+      ]
+    },
+    {
       "id": "p-itamar-ben-gvir",
       "name": "Itamar Ben-Gvir",
       "category": "international",
@@ -2718,6 +2967,14 @@
       ]
     },
     {
+      "id": "p-laura-loomer",
+      "name": "Laura Loomer",
+      "category": "international",
+      "names": [
+        "Laura Loomer"
+      ]
+    },
+    {
       "id": "p-lindsey-graham",
       "name": "Lindsey Graham",
       "category": "international",
@@ -2726,6 +2983,15 @@
         "Senator Lindsey Graham"
       ],
       "verifiedOnly": true
+    },
+    {
+      "id": "maga",
+      "name": "MAGA",
+      "category": "international",
+      "keys": [],
+      "namePatterns": [
+        "\\bMAGA\\b"
+      ]
     },
     {
       "id": "p-marco-rubio",
@@ -2763,6 +3029,15 @@
         "Speaker Mike Johnson"
       ],
       "verifiedOnly": true
+    },
+    {
+      "id": "p-nick-fuentes",
+      "name": "Nick Fuentes",
+      "category": "international",
+      "names": [
+        "Nick Fuentes",
+        "Nicholas J. Fuentes"
+      ]
     },
     {
       "id": "p-pam-bondi",
@@ -2867,6 +3142,15 @@
       "verifiedOnly": true
     },
     {
+      "id": "p-tommy-robinson",
+      "name": "Tommy Robinson",
+      "category": "international",
+      "names": [
+        "Tommy Robinson",
+        "Stephen Yaxley-Lennon"
+      ]
+    },
+    {
       "id": "p-tucker-carlson",
       "name": "Tucker Carlson",
       "category": "international",
@@ -2950,7 +3234,15 @@
           "mode": "exact"
         },
         {
+          "text": "FPÖ",
+          "mode": "exact"
+        },
+        {
           "text": "Freie Sachsen",
+          "mode": "exact"
+        },
+        {
+          "text": "Generation Deutschland",
           "mode": "exact"
         },
         {
@@ -3046,6 +3338,10 @@
           "mode": "exact"
         },
         {
+          "text": "Anti-Spiegel",
+          "mode": "exact"
+        },
+        {
           "text": "Apollo News",
           "mode": "exact"
         },
@@ -3130,6 +3426,18 @@
           "mode": "exact"
         },
         {
+          "text": "Report24",
+          "mode": "exact"
+        },
+        {
+          "text": "RT DE",
+          "mode": "exact"
+        },
+        {
+          "text": "RT Deutsch",
+          "mode": "exact"
+        },
+        {
           "text": "Tichys Einblick",
           "mode": "exact"
         },
@@ -3178,6 +3486,22 @@
           "mode": "forms"
         },
         {
+          "text": "Pegida",
+          "mode": "exact"
+        },
+        {
+          "text": "Querdenken 711",
+          "mode": "exact"
+        },
+        {
+          "text": "Querdenker",
+          "mode": "forms"
+        },
+        {
+          "text": "Reconquista Germanica",
+          "mode": "exact"
+        },
+        {
           "text": "Reichsbürger",
           "mode": "forms"
         }
@@ -3198,8 +3522,16 @@
           "mode": "forms"
         },
         {
+          "text": "Erik Ahrens",
+          "mode": "forms"
+        },
+        {
           "text": "Eva Herman",
           "mode": "exact"
+        },
+        {
+          "text": "Götz Kubitschek",
+          "mode": "forms"
         },
         {
           "text": "Hildmann",
@@ -3207,6 +3539,14 @@
         },
         {
           "text": "Jebsen",
+          "mode": "forms"
+        },
+        {
+          "text": "Julian Reichelt",
+          "mode": "forms"
+        },
+        {
+          "text": "Jürgen Elsässer",
           "mode": "forms"
         },
         {
@@ -3224,6 +3564,50 @@
         {
           "text": "Klagemauer.TV",
           "mode": "exact"
+        },
+        {
+          "text": "Kubitschek",
+          "mode": "forms"
+        },
+        {
+          "text": "Lutz Bachmann",
+          "mode": "forms"
+        },
+        {
+          "text": "Martin Sellner",
+          "mode": "forms"
+        },
+        {
+          "text": "Michael Stürzenberger",
+          "mode": "forms"
+        },
+        {
+          "text": "Naomi Seibt",
+          "mode": "forms"
+        },
+        {
+          "text": "Nerling",
+          "mode": "forms"
+        },
+        {
+          "text": "Nikolai Nerling",
+          "mode": "forms"
+        },
+        {
+          "text": "Sellner",
+          "mode": "forms"
+        },
+        {
+          "text": "Stürzenberger",
+          "mode": "forms"
+        },
+        {
+          "text": "Tim Kellner",
+          "mode": "forms"
+        },
+        {
+          "text": "Volkslehrer",
+          "mode": "forms"
         }
       ]
     },
@@ -3255,6 +3639,10 @@
         },
         {
           "text": "Andreas Jurca",
+          "mode": "forms"
+        },
+        {
+          "text": "Andreas Kalbitz",
           "mode": "forms"
         },
         {
@@ -3422,6 +3810,14 @@
           "mode": "forms"
         },
         {
+          "text": "Hans-Georg Maaßen",
+          "mode": "forms"
+        },
+        {
+          "text": "Hans-Georg Maassen",
+          "mode": "forms"
+        },
+        {
           "text": "Hans-Thomas Tillschneider",
           "mode": "forms"
         },
@@ -3466,6 +3862,10 @@
           "mode": "forms"
         },
         {
+          "text": "Jean-Pascal Hohm",
+          "mode": "forms"
+        },
+        {
           "text": "Jens Spahn",
           "mode": "forms"
         },
@@ -3479,6 +3879,10 @@
         },
         {
           "text": "Jurca",
+          "mode": "forms"
+        },
+        {
+          "text": "Kalbitz",
           "mode": "forms"
         },
         {
@@ -3543,6 +3947,10 @@
         },
         {
           "text": "Lucassen",
+          "mode": "forms"
+        },
+        {
+          "text": "Maaßen",
           "mode": "forms"
         },
         {
@@ -3999,6 +4407,10 @@
       "default": true,
       "words": [
         {
+          "text": "Andrew Tate",
+          "mode": "forms"
+        },
+        {
           "text": "Bibi Claßen",
           "mode": "forms"
         },
@@ -4092,6 +4504,14 @@
         },
         {
           "text": "Jürgen Drews",
+          "mode": "forms"
+        },
+        {
+          "text": "Kanye",
+          "mode": "forms"
+        },
+        {
+          "text": "Kanye West",
           "mode": "forms"
         },
         {
@@ -4230,6 +4650,10 @@
           "mode": "forms"
         },
         {
+          "text": "Herbert Kickl",
+          "mode": "forms"
+        },
+        {
           "text": "Ivanka",
           "mode": "forms"
         },
@@ -4238,7 +4662,15 @@
           "mode": "forms"
         },
         {
+          "text": "Kickl",
+          "mode": "forms"
+        },
+        {
           "text": "Kushner",
+          "mode": "forms"
+        },
+        {
+          "text": "Laura Loomer",
           "mode": "forms"
         },
         {
@@ -4246,8 +4678,21 @@
           "mode": "forms"
         },
         {
+          "text": "Loomer",
+          "mode": "forms"
+        },
+        {
           "text": "Macron",
           "mode": "forms"
+        },
+        {
+          "text": "MAGA",
+          "mode": "exact",
+          "case": true
+        },
+        {
+          "text": "Make America Great Again",
+          "mode": "exact"
         },
         {
           "text": "Musk",
@@ -4259,6 +4704,10 @@
         },
         {
           "text": "Netanyahu",
+          "mode": "forms"
+        },
+        {
+          "text": "Nick Fuentes",
           "mode": "forms"
         },
         {
@@ -4310,6 +4759,10 @@
           "mode": "forms"
         },
         {
+          "text": "Tommy Robinson",
+          "mode": "forms"
+        },
+        {
           "text": "Trump",
           "mode": "forms"
         },
@@ -4327,6 +4780,10 @@
         },
         {
           "text": "Vought",
+          "mode": "forms"
+        },
+        {
+          "text": "Yaxley-Lennon",
           "mode": "forms"
         },
         {
