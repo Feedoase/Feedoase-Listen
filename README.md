@@ -6,7 +6,7 @@ Feedoase für Firefox: https://addons.mozilla.org/de/firefox/addon/feedoase/
 
 In diesem Repository liegt die Zentrale Sperrliste von Feedoase, die Datei `sperrliste.json`.
 
-![Schmale Hinweise an der Stelle ausgeblendeter Beiträge](bilder/leisten.png)
+![Fenster nach dem Klick auf ⛔ neben einem Absender](bilder/fenster.png)
 
 **Was Feedoase ausblendet**
 
@@ -24,7 +24,7 @@ In diesem Repository liegt die Zentrale Sperrliste von Feedoase, die Datei `sper
 * Absender, die du immer sehen willst, trägst du als Ausnahme ein.
 * In den Einstellungen verwaltest du gesperrte Absender, Wörter, Ausnahmen und die Plattformen.
 
-![Fenster nach dem Klick auf ⛔ neben einem Absender](bilder/fenster.png)
+![Schmale Hinweise an der Stelle ausgeblendeter Beiträge](bilder/leisten.png)
 
 **Datenschutz**
 
