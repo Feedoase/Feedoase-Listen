@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": "2026.12.07.2235",
+  "version": "2026.12.07.2340",
   "name": "Zentrale Sperrliste von Feedoase (Startfassung)",
   "categories": {
     "partei": "Parteien",
@@ -1118,6 +1118,25 @@
       "category": "onlinekanaele",
       "names": [
         "Attila Hildmann"
+      ]
+    },
+    {
+      "id": "p-ben-berndt",
+      "name": "Ben Berndt",
+      "category": "onlinekanaele",
+      "keys": [
+        "ig:u:ben_ungeskriptet",
+        "tt:u:ungeskriptet"
+      ],
+      "namePatterns": [
+        {
+          "pattern": "^\\{?ungeskriptet\\b",
+          "flags": "i"
+        }
+      ],
+      "names": [
+        "Ben Berndt",
+        "Benjamin Berndt"
       ]
     },
     {
