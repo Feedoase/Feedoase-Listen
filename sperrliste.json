@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": "2026.11.29.2250",
+  "version": "2026.12.07.1755",
   "name": "Zentrale Sperrliste von Feedoase (Startfassung)",
   "categories": {
     "partei": "Parteien",
@@ -1893,6 +1893,17 @@
         "Michael Kretschmer"
       ],
       "verifiedOnly": true
+    },
+    {
+      "id": "p-miguel-klauss",
+      "name": "Miguel Klauß",
+      "category": "politiker",
+      "keys": [
+        "fb:u:klaussafd"
+      ],
+      "names": [
+        "Miguel Klauß"
+      ]
     },
     {
       "id": "p-monika-gruetters",
