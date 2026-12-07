@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": "2026.12.07.1755",
+  "version": "2026.12.07.2235",
   "name": "Zentrale Sperrliste von Feedoase (Startfassung)",
   "categories": {
     "partei": "Parteien",
@@ -1531,6 +1531,17 @@
       "category": "politiker",
       "names": [
         "Friedrich Merz"
+      ]
+    },
+    {
+      "id": "p-gerd-mannes",
+      "name": "Gerd Mannes",
+      "category": "politiker",
+      "keys": [
+        "fb:u:gerdmannesr"
+      ],
+      "names": [
+        "Gerd Mannes"
       ]
     },
     {
