@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": "2026.12.08.0825",
+  "version": "2026.12.11.0955",
   "name": "Zentrale Sperrliste von Feedoase (Startfassung)",
   "categories": {
     "partei": "Parteien",
@@ -1180,6 +1180,17 @@
       ]
     },
     {
+      "id": "p-jens-cotta",
+      "name": "Jens Cotta",
+      "category": "onlinekanaele",
+      "keys": [
+        "fb:u:jenscotta"
+      ],
+      "names": [
+        "Jens Cotta"
+      ]
+    },
+    {
       "id": "p-julian-reichelt",
       "name": "Julian Reichelt",
       "category": "onlinekanaele",
@@ -1316,6 +1327,10 @@
       "id": "p-tim-kellner",
       "name": "Tim Kellner",
       "category": "onlinekanaele",
+      "keys": [
+        "fb:u:autor.tim.k",
+        "ig:u:timm.kellner"
+      ],
       "names": [
         "Tim Kellner"
       ]
@@ -3588,6 +3603,10 @@
         },
         {
           "text": "Jebsen",
+          "mode": "forms"
+        },
+        {
+          "text": "Jens Cotta",
           "mode": "forms"
         },
         {
